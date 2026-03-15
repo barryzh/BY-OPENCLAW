@@ -1,0 +1,19 @@
+{
+    "target_url": "https://aidacc.asiainfo.com.cn:10081/TONGYI/index.html",
+    "team_filter": "结算产品部",
+    "date_start": "2026-03-10",
+    "date_end": "2026-03-10",
+    "output_format": "csv",
+    "fields": [
+        "排名",
+        "姓名",
+        "部门",
+        "总代码变更行数",
+        "总代码采纳行数",
+        "总代码变更采纳率",
+        "代码补全变更行数",
+        "代码补全采纳行数",
+        "代码补全采纳率",
+        "问答次数"
+    ]
+}
